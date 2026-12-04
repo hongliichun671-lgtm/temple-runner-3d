@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <title>🏛️ Temple Runner 3D</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -20,6 +20,7 @@
                 <div class="controls-info">
                     <p><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> — Switch lanes</p>
                     <p><kbd>↑</kbd> or <kbd>W</kbd> — Jump</p>
+                    <p>📱 On mobile: <b>Swipe</b> left/right to move, swipe up to jump</p>
                     <p><kbd>Space</kbd> — Start / Restart</p>
                 </div>
                 <button id="startBtn" class="btn">▶️ Start Game</button>
@@ -34,6 +35,11 @@
                 <p class="final-score">Coins: <span id="finalCoins">0</span></p>
                 <button id="restartBtn" class="btn">🔄 Play Again</button>
             </div>
+        </div>
+        <div id="touchControls" class="touch-controls">
+            <button class="touch-btn" id="btnLeft" aria-label="Move left">◀</button>
+            <button class="touch-btn jump" id="btnJump" aria-label="Jump">⬆</button>
+            <button class="touch-btn" id="btnRight" aria-label="Move right">▶</button>
         </div>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
