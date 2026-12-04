@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏛️ Temple Runner 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="hud">
+            <div class="hud-item">🏃 <span id="distance">0</span> m</div>
+            <div class="hud-item">🪙 <span id="coins">0</span></div>
+            <div class="hud-item">👾 <span id="creatures">0</span></div>
+        </div>
+        <div id="overlay" class="overlay">
+            <div class="overlay-content">
+                <h1>🏛️ Temple Runner 3D</h1>
+                <p>Run through the ancient temple and escape the strange creatures!</p>
+                <div class="controls-info">
+                    <p><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> — Switch lanes</p>
+                    <p><kbd>↑</kbd> or <kbd>W</kbd> — Jump</p>
+                    <p><kbd>Space</kbd> — Start / Restart</p>
+                </div>
+                <button id="startBtn" class="btn">▶️ Start Game</button>
+                <p class="high-score">🏆 High Score: <span id="highScore">0</span> m</p>
+            </div>
+        </div>
+        <div id="gameOver" class="overlay hidden">
+            <div class="overlay-content">
+                <h1>💀 Game Over!</h1>
+                <p>The creatures caught you!</p>
+                <p class="final-score">Distance: <span id="finalDistance">0</span> m</p>
+                <p class="final-score">Coins: <span id="finalCoins">0</span></p>
+                <button id="restartBtn" class="btn">🔄 Play Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
